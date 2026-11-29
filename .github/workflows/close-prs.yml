@@ -1,0 +1,15 @@
+# The README is generated daily from the artifacts.place catalog, so pull requests would be overwritten.
+# Same approach as wong2/awesome-mcp-servers: close on open and point to the one submission path.
+name: Close pull requests
+on:
+  pull_request_target:
+    types: [opened]
+permissions:
+  pull-requests: write
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: superbrothers/close-pull-request@v3
+        with:
+          comment: "Thanks! The README is generated every day from the artifacts.place catalog, so edits here would be overwritten. Please submit the app with this form instead: https://github.com/edwluo/awesome-artifact-apps/issues/new?template=submit-app.yml"
