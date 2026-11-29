@@ -1,0 +1,43 @@
+name: Submit an app
+description: Suggest a Claude artifact that works well as a desktop app
+title: "Submit: "
+labels: [submission]
+body:
+  - type: markdown
+    attributes:
+      value: We open every link in a real browser before listing it and write the description ourselves. Listed apps also appear on artifacts.place.
+  - type: input
+    id: link
+    attributes:
+      label: Artifact link
+      description: The public claude.ai/artifact/… link
+      placeholder: https://claude.ai/artifact/…
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: App name
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does
+      description: One or two sentences. Mention any permissions it asks for (notifications, menu bar, full access).
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Did you make it?
+      options:
+        - Yes, I made it
+        - No, I'm sharing someone else's app
+    validations:
+      required: true
+  - type: input
+    id: profile
+    attributes:
+      label: Maker's profile link
+      description: X, GitHub or personal site, used for the "By" credit
