@@ -4,7 +4,7 @@ A hand-checked list of Claude artifacts you can install as Mac and Windows apps.
 
 Since November 24, 2026, Claude for Mac and Windows can turn an artifact into a desktop app with **Install as app**. Every app below was opened in a real browser before it was listed. Browse them with screenshots at **[artifacts.place](https://artifacts.place)**.
 
-**137 apps** · updated automatically from the [artifacts.place](https://artifacts.place) catalog · [Submit an app](#submit-an-app)
+**131 apps** · updated automatically from the [artifacts.place](https://artifacts.place) catalog · [Submit an app](#submit-an-app)
 
 ## How to install
 
@@ -21,8 +21,8 @@ Full guide: [How to install a Claude artifact as a desktop app](https://artifact
 - [Learning](#learning)
 - [Data](#data)
 - [Productivity](#productivity)
-- [Design](#design)
 - [Utilities](#utilities)
+- [Design](#design)
 - [Developer](#developer)
 - [Files](#files)
 
@@ -34,8 +34,7 @@ Full guide: [How to install a Claude artifact as a desktop app](https://artifact
 
 ## Fun
 
-- [Ares × Morphe — Playlist](https://artifacts.place/apps/ares-morphe-playlist) - Browse and play songs from Ares, Morphe and related artists (in Korean). Shared by [@xxxiaman](https://x.com/xxxiaman) · [Open in Claude](https://claude.ai/artifact/QFZahYkyehseMsnYDZi7gR)
-- [Bake & Brake](https://artifacts.place/apps/bake-and-brake) - Watch a miniature bakery street come alive with vehicles and music. By [@kurachimai](https://x.com/kurachimai) · [Open in Claude](https://claude.ai/artifact/9heAapjqF6ht9A6suQZdn8)
+- [Bake & Brake](https://artifacts.place/apps/bake-and-brake) - Watch a miniature bakery street scene with a bus, camera views and music. By [@kurachimai](https://x.com/kurachimai) · [Open in Claude](https://claude.ai/artifact/9heAapjqF6ht9A6suQZdn8)
 - [Black Magic](https://artifacts.place/apps/black-magic-goal-game) - Think of a Premier League goal and let the crystal ball guess it. Shared by [@Lukas00454055](https://x.com/Lukas00454055) · [Open in Claude](https://claude.ai/artifact/Fio6Ehh469oA9yTMzYDuDj)
 - [Cargo Surfin'](https://artifacts.place/apps/cargo-surfin) - Surf a cargo ship over stormy waves and score points with aerial tricks. By [@merklegroot](https://x.com/merklegroot) · [Open in Claude](https://claude.ai/artifact/BvyxHr7sQag56hGA86RgFH)
 - [Claude Wheels](https://artifacts.place/apps/claude-wheels) - Launch 11 die-cast cars down orange tracks with loops and color-changing dips. By [@piyush_dhoka27](https://x.com/piyush_dhoka27) · [Open in Claude](https://claude.ai/artifact/XeK9ztQQQ5AarrMYKAVuzK)
@@ -52,7 +51,7 @@ Full guide: [How to install a Claude artifact as a desktop app](https://artifact
 - [Mój PC w 3D](https://artifacts.place/apps/my-pc-in-3d) - Walk through a desktop PC build in 3D, part by part (in Polish). By [@MilyMiszczu](https://x.com/MilyMiszczu) · [Open in Claude](https://claude.ai/artifact/T8bGnXrtUkifMExeB7bfNX)
 - [Nutcracker Battle: Toy Soldiers vs. the Rat King](https://artifacts.place/apps/nutcracker-battle) - Play a Christmas arcade game of toy soldiers against the Rat King with Tchaikovsky music. By [@SiouxlandFamily](https://x.com/SiouxlandFamily) · [Open in Claude](https://claude.ai/artifact/JiaGHpvjsNbFQD1hoZGN8k)
 - [Orbweaver](https://artifacts.place/apps/orbweaver-web-game) - Spin a spider web, catch insects and protect your silk from birds. Shared by [@AaronOrtizDPT](https://x.com/AaronOrtizDPT) · [Open in Claude](https://claude.ai/artifact/Nwdu4aJQwQ529a6vRWcEDq)
-- [Pattern Brain](https://artifacts.place/apps/pattern-brain-memory-game) - Watch, remember and repeat patterns in a game that gets harder. By [@zigg_zagg_pix](https://x.com/zigg_zagg_pix) · [Open in Claude](https://claude.ai/artifact/8ZmrDxJ4JccGRDreu6tyD5)
+- [Pattern Brain](https://artifacts.place/apps/pattern-brain-memory-game) - Play a minimalist wordless pattern game on a tile grid. By [@zigg_zagg_pix](https://x.com/zigg_zagg_pix) · [Open in Claude](https://claude.ai/artifact/8ZmrDxJ4JccGRDreu6tyD5)
 - [Photon Dash](https://artifacts.place/apps/photon-dash) - Ride one photon from the Sun through a solar array and into an AI cluster. By [Artlands](https://github.com/Artlands) · [Open in Claude](https://claude.ai/artifact/N62dhZ5E4VnShD3HJtuEP6)
 - [Puddle.io](https://artifacts.place/apps/puddle-io) - Steer a drop of liquid, absorb dew and survive the tilt, built in raw WebGL2. By [@Spidermanzdev](https://x.com/Spidermanzdev) · [Open in Claude](https://claude.ai/artifact/7qC7UDZ9EAMnstT8Q35ivM)
 - [QRブレイカー (QR Breaker)](https://artifacts.place/apps/qr-breaker-puzzle) - Black out QR code squares in as few moves as possible (in Japanese). Shared by [@kakogawa675](https://x.com/kakogawa675) · [Open in Claude](https://claude.ai/artifact/PUAaQThGdwWkZB8Mfow4ja)
@@ -64,17 +63,17 @@ Full guide: [How to install a Claude artifact as a desktop app](https://artifact
 - [Supercar Battleships](https://artifacts.place/apps/supercar-battleships) - Sink 17 hidden supercars on a 10x10 grid in a daily puzzle or against the computer. Shared by [@Only9built](https://x.com/Only9built) · [Open in Claude](https://claude.ai/artifact/LmDASqRBN4SEGyVK5xpwHV)
 - [The Case of the Vanished Star](https://artifacts.place/apps/case-of-the-vanished-star) - Solve an advent mystery at Hollybrook Inn with a new clue each day. By [@AnanyaGrover1](https://x.com/AnanyaGrover1) · [Open in Claude](https://claude.ai/artifact/6dcwA35sobDJa2sCcBzCRG)
 - [The Long Table](https://artifacts.place/apps/the-long-table) - Step past a Thanksgiving card intro to a 3D table where each seat is a year since 1621. By [@mnt_rushmore](https://x.com/mnt_rushmore) · [Open in Claude](https://claude.ai/artifact/2B4USomMv3YuBremX5nBr5)
-- [Three takes.](https://artifacts.place/apps/three-takes-player) - Play the three tracks Parhelion, Undertow and Isostasy. By [@p_kot1](https://x.com/p_kot1) · [Open in Claude](https://claude.ai/artifact/EJF4US4n6dsRU1NqwcbX1k)
 - [Tiny Trains](https://artifacts.place/apps/tiny-trains) - A little puzzle world of trains, stations, towns and people. By [tsunamifury on HN](https://news.ycombinator.com/user?id=tsunamifury) · [Open in Claude](https://claude.ai/artifact/BVkB3o83k2AuJhoaGqMeUy)
-- [Tradewinds Cottage](https://artifacts.place/apps/tradewinds-cottage) - Look around a detailed 3D coastal cottage converted from a Blender scene. By [@latentmoss](https://x.com/latentmoss) · [Open in Claude](https://claude.ai/artifact/KzrFCz19C4dECPooe8MfnT)
-- [Unlabelled 404](https://artifacts.place/apps/unlabelled-404) - Steer a shopping cart through a fashion store and dodge obstacles. By [@DotsYoyo](https://x.com/DotsYoyo) · [Open in Claude](https://claude.ai/artifact/E9d4GVdSJCV5huaFSzjWBr)
+- [Tradewinds Cottage](https://artifacts.place/apps/tradewinds-cottage) - View a detailed 3D tropical coastal cottage on stilts with a dock and boat. By [@latentmoss](https://x.com/latentmoss) · [Open in Claude](https://claude.ai/artifact/KzrFCz19C4dECPooe8MfnT)
+- [Unlabelled 404](https://artifacts.place/apps/unlabelled-404) - Steer a 3D shopping cart through a fashion store aisle on a concept 404 page. By [@DotsYoyo](https://x.com/DotsYoyo) · [Open in Claude](https://claude.ai/artifact/E9d4GVdSJCV5huaFSzjWBr)
 - [Янтарный порт (Amber Port)](https://artifacts.place/apps/yantarny-port) - Explore an open coastal city through ten missions and multiple vehicles. By [@Salamon2228](https://x.com/Salamon2228) · [Open in Claude](https://claude.ai/artifact/U793YdBuTSokudKis6WRCp)
 - [あなたと正反対の車診断 (The Car Least Suited to You)](https://artifacts.place/apps/opposite-car-diagnosis) - Answer 16 questions to find which of 143 cars suits you least (in Japanese). Shared by [@www11bigorjpkkk](https://x.com/www11bigorjpkkk) · [Open in Claude](https://claude.ai/artifact/MjtXkTNEPGLo9CZKUzxrjM)
 - [ねがいの迷宮 (Labyrinth of Wishes)](https://artifacts.place/apps/negai-no-meikyu) - A pixel-art roguelike: twenty floors of a maze that changes every run. By [@eejdOP44mR63923](https://x.com/eejdOP44mR63923) · [Open in Claude](https://claude.ai/artifact/3qYJTamfu3hrrh83AacgKS)
 - [ひとふでロケット (One-Stroke Rocket)](https://artifacts.place/apps/one-stroke-rocket) - Draw a rocket in one stroke and watch it fly into space (in Japanese). Shared by [@miyuki_h4nj3d](https://x.com/miyuki_h4nj3d) · [Open in Claude](https://claude.ai/artifact/SpjH7fTtq5ZarL1xF3Bdoz)
-- [もっち (Mochi)](https://artifacts.place/apps/motchi-mochi-toy) - Poke, pinch and stretch a soft mochi character with fingers or chopsticks. Shared by [@Roil_HCI](https://x.com/Roil_HCI) · [Open in Claude](https://claude.ai/artifact/SYoZJL5Qxo8jkbFTZAWvf9)
+- [もっち (Mochi)](https://artifacts.place/apps/motchi-mochi-toy) - Poke, pinch and pet a soft mochi character with fingers, chopsticks or palm. Shared by [@Roil_HCI](https://x.com/Roil_HCI) · [Open in Claude](https://claude.ai/artifact/SYoZJL5Qxo8jkbFTZAWvf9)
 - [コンカフェガチャ (Concept Café Gacha)](https://artifacts.place/apps/concept-cafe-gacha) - Open card packs to pick from 451 concept cafés (in Japanese). Shared by [@Sigirei0201](https://x.com/Sigirei0201) · [Open in Claude](https://claude.ai/artifact/ApkmEuv5kwY4fDQJNwAJcG)
 - [ニチアサ視聴ログ (Nichiasa Watch Log)](https://artifacts.place/apps/nichiasa-watch-log) - Track which Kamen Rider and Super Sentai series you have watched and share a card. Shared by [@utrin954](https://x.com/utrin954) · [Open in Claude](https://claude.ai/artifact/D52MQMhWrtZ5Z726kAanUS)
+- [切り絵漫才スタジオ (Paper-Cut Manzai Studio)](https://artifacts.place/apps/paper-cut-manzai-studio) - Edit paper-cut comedy characters while their manzai plays (in Japanese). Shared by [@nakazakifam](https://x.com/nakazakifam) · [Open in Claude](https://claude.ai/artifact/EYmYxfwZp5tqmDmgxjyXC8)
 - [安宅の関 体験版 (Ataka Barrier Demo)](https://artifacts.place/apps/ataka-no-seki-demo) - Explore real mountain trail photos in a first-person Yoshitsune adventure game. By [@Suikohdo](https://x.com/Suikohdo) · [Open in Claude](https://claude.ai/artifact/Be19ro8D3R86waPtT8xPPF)
 - [広告でよく見るやつ (The Game You Often See in Ads)](https://artifacts.place/apps/mobile-ad-lane-shooter) - Multiply your squad and defeat bosses in an ad-style lane shooter. By [@JIN090316](https://x.com/JIN090316) · [Open in Claude](https://claude.ai/artifact/Ej7V5CBhfTZfUPyeTaVzUY)
 - [運命の人の顔 霊視鑑定 (The Face of Your Destined Person: Psychic Reading)](https://artifacts.place/apps/destined-person-face) - Generate an illustrated face and traits for your destined person. Shared by [@ENF_poo](https://x.com/ENF_poo) · [Open in Claude](https://claude.ai/artifact/AxeUYdJFLso5unsGhnL5Qp)
@@ -84,7 +83,7 @@ Full guide: [How to install a Claude artifact as a desktop app](https://artifact
 
 ## Learning
 
-- [Advent Calendars](https://artifacts.place/apps/advent-of-claude-calendars) - Open three advent calendars that organize Ado's daily Claude tips. By [@sonia_toqqe](https://x.com/sonia_toqqe) · [Open in Claude](https://claude.ai/artifact/SdJpuFcYtJqQnB7migpZLw)
+- [Ado's Advent of Claude 2026](https://artifacts.place/apps/advent-of-claude-calendars) - Browse three illustrated advent calendars organizing Ado's Advent of Claude 2026 posts. By [@sonia_toqqe](https://x.com/sonia_toqqe) · [Open in Claude](https://claude.ai/artifact/SdJpuFcYtJqQnB7migpZLw)
 - [Arabic Dialect Proximity](https://artifacts.place/apps/arabic-dialect-proximity) - Map how closely 150-plus spoken Arabic varieties relate to one another. By [tzury on HN](https://news.ycombinator.com/user?id=tzury) · [Open in Claude](https://claude.ai/artifact/3siWSWUruHevarmRMZ5pHr)
 - [Before the First Light](https://artifacts.place/apps/before-the-first-light) - Take an interactive journey from the universe's beginning to the end of time. By [@itsnurettin](https://x.com/itsnurettin) · [Open in Claude](https://claude.ai/artifact/8Lpv3RtYSih4UyFmR8V6ZN)
 - [Bismarck](https://artifacts.place/apps/bismarck-gunnery-simulator) - Aim and fire the Bismarck's guns in a 3D naval gunnery simulator. Shared by [@vib3coded](https://x.com/vib3coded) · [Open in Claude](https://claude.ai/artifact/9ExLq9BA1qQt7gcUSaviTT)
@@ -123,7 +122,7 @@ Full guide: [How to install a Claude artifact as a desktop app](https://artifact
 
 ## Data
 
-- [BAAJA Legislative Versions](https://artifacts.place/apps/baaja-legislative-versions) - Compare two versions of a US bill with 726 highlighted wording changes. By [@Corey_Leander](https://x.com/Corey_Leander) · [Open in Claude](https://claude.ai/artifact/GdvFDTLjiubq4iLBx9G7JQ)
+- [BAAJA Legislative Versions](https://artifacts.place/apps/baaja-legislative-versions) - Compare two versions of a US bill with 726 highlighted changes. By [@Corey_Leander](https://x.com/Corey_Leander) · [Open in Claude](https://claude.ai/artifact/GdvFDTLjiubq4iLBx9G7JQ)
 - [Carriles para colectivos CABA](https://artifacts.place/apps/carriles-colectivos-caba) - Explore bus route density across Buenos Aires to spot candidate bus lanes (in Spanish). Shared by [@_Chonfa_](https://x.com/_Chonfa_) · [Open in Claude](https://claude.ai/artifact/WVPzD8RFyR4QCsWJ6WGrtK)
 - [Damage Over Time](https://artifacts.place/apps/damage-over-time) - A chart of how much lasting damage each major crisis since 2000 left behind. By [@Ciprian_Dobrea](https://x.com/Ciprian_Dobrea) · [Open in Claude](https://claude.ai/artifact/7jW3Vdaz1kqn9hEPPgAeLj)
 - [Emendamenti Bilancio 2027](https://artifacts.place/apps/italy-budget-amendments-2027) - All 6,558 amendments to Italy's 2027 budget law in one filterable table (in Italian). By [@Tommix____](https://x.com/Tommix____) · [Open in Claude](https://claude.ai/artifact/D5WQFUaW1R2Z67CGSseZGe)
@@ -136,11 +135,8 @@ Full guide: [How to install a Claude artifact as a desktop app](https://artifact
 - [Predicción de escaños: generales del 29-N 2026](https://artifacts.place/apps/prediccion-escanos-29n-2026) - Allocate Spain's 350 parliamentary seats by province and tally majorities (in Spanish). Shared by [@mateospqr](https://x.com/mateospqr) · [Open in Claude](https://claude.ai/artifact/JC8fdGyxVyv2h9m4DQkuuc)
 - [School Days Off, Then and Now](https://artifacts.place/apps/school-days-off) - Compare DC public school days off today with Arlington schedules from 1999. By [@tjl](https://x.com/tjl) · [Open in Claude](https://claude.ai/artifact/Sm9bWJXdCob6xQ9ygmqXwU)
 - [South Bay Shake](https://artifacts.place/apps/south-bay-shake) - Replay Southern California earthquakes on a 3D map with a virtual seismometer. By [@ConorNeu](https://x.com/ConorNeu) · [Open in Claude](https://claude.ai/artifact/APfnNo4pgY5Hnx92QnfQAW)
-- [Spaulding and Cortland Courtyard Block](https://artifacts.place/apps/spaulding-cortland-courtyard) - Explore a 60-home courtyard proposal with site plans and 3D massing. Shared by [@UrbanCourtyard](https://x.com/UrbanCourtyard) · [Open in Claude](https://claude.ai/artifact/1pcSwFYTWuhwSsprVNvbfX)
 - [Where do Nobel laureates come from?](https://artifacts.place/apps/nobel-laureates-birth-map) - Map the birth countries of 1,005 Nobel laureates from 1901 to 2026. Shared by [@AdamPtrsen](https://x.com/AdamPtrsen) · [Open in Claude](https://claude.ai/artifact/4nNG5AoL9rL7YWyiqGfEta)
 - [רבע המאה האחרון של המתמטיקה האנושית (The Last Quarter Century of Human Mathematics)](https://artifacts.place/apps/human-mathematics-quarter-century) - Explore 300 mathematics achievements from 2000 to 2025 (in Hebrew). Shared by [@tamritzblog](https://x.com/tamritzblog) · [Open in Claude](https://claude.ai/artifact/3AKrij3iWjzy7sBKeV7PdM)
-- [ふもとっぱら 星空ガイド (Fumotoppara Stargazing Guide)](https://artifacts.place/apps/fumotoppara-stargazing-guide) - Check clouds, moonlight and constellations with a Japanese stargazing guide. Shared by [@ktakemaru](https://x.com/ktakemaru) · [Open in Claude](https://claude.ai/artifact/74esnLhv9t2ksZhxP2uysf)
-- [ふもとっぱらキャンプ場 (Fumotoppara Campsite)](https://artifacts.place/apps/fumotoppara-weather-forecast) - Create a detailed Japanese weather outlook for a campsite or other location. Shared by [@ktakemaru](https://x.com/ktakemaru) · [Open in Claude](https://claude.ai/artifact/EXaeesdWwG5pXdvDYvr8HN)
 - [出版リサーチ索引 (Publishing Research Index)](https://artifacts.place/apps/publishing-research-index) - Search 330 primary sources for publishing industry numbers and evidence. By [@bookon](https://x.com/bookon) · [Open in Claude](https://claude.ai/artifact/NM9EBgzrG5aL1mjUDMELBP)
 - [水晶玉の開け方比較 (Crystal Ball Strategy Comparison)](https://artifacts.place/apps/crystal-ball-strategy-compare) - Compare four ways to open the Slay the Spire 2 Crystal Ball event and inspect each board. By [@2_mv5](https://x.com/2_mv5) · [Open in Claude](https://claude.ai/artifact/T9gXkujUJGafkygKf8kyGU)
 
@@ -154,8 +150,16 @@ Full guide: [How to install a Claude artifact as a desktop app](https://artifact
 - [MELCronograma](https://artifacts.place/apps/melcronograma) - Track study goals, XP and exam countdowns in a Portuguese study planner. Shared by [@MELdicina](https://x.com/MELdicina) · [Open in Claude](https://claude.ai/artifact/24h4Kbjw8wNAUhjYJ9fkH8)
 - [Taffy](https://artifacts.place/apps/taffy) - A tactile timer you set by pulling either end like taffy. By [@KrishBhakta05](https://x.com/KrishBhakta05) · [Open in Claude](https://claude.ai/artifact/7oa9peKkfSCu6pbkcvgdPS)
 - [Tally](https://artifacts.place/apps/tally) - A calm to-do list that keeps today in your menu bar. By [Felix Rieseberg](https://x.com/felixrieseberg) · [Open in Claude](https://claude.ai/artifact/KJZ1RnWQgTbUe531BtzDik)
-- [ケロスク (Kerosuke)](https://artifacts.place/apps/kerosuke) - Track twice-daily toothbrushing squats and hatch a frog over seven days. By [@mekemoke](https://x.com/mekemoke) · [Open in Claude](https://claude.ai/artifact/Gz2Y1BcnfvUjo7fYd8vbA5)
-- [新聞 for me (Newspaper for Me)](https://artifacts.place/apps/shinbun-for-me) - Browse a daily Japanese newspaper with dates and shuffled story layouts. By [@terakoyanattoku](https://x.com/terakoyanattoku) · [Open in Claude](https://claude.ai/artifact/RK1kYAN8dSH2RTU96HMQe9)
+- [ケロスク (Kerosuku)](https://artifacts.place/apps/kerosuke) - Track twice-daily toothbrushing squats and hatch a frog over seven days. By [@mekemoke](https://x.com/mekemoke) · [Open in Claude](https://claude.ai/artifact/Gz2Y1BcnfvUjo7fYd8vbA5)
+
+## Utilities
+
+- [38 Special](https://artifacts.place/apps/38-special-clock) - Watch a live 8-hour ring alongside a conventional 12-hour clock. Shared by [@punkofcatz](https://x.com/punkofcatz) · [Open in Claude](https://claude.ai/artifact/EP1yDNMSYPCMgFbMwggsXZ)
+- [AGF 2026 관람 (AGF 2026 Visitor Guide)](https://artifacts.place/apps/agf-2026-booth-finder) - Search 118 AGF booths, find them on the map and make a checklist. Shared by [@Yae_Yi_](https://x.com/Yae_Yi_) · [Open in Claude](https://claude.ai/artifact/5haTrUJrWXdXThcfNwhob3)
+- [Facet Projection Lab](https://artifacts.place/apps/facet-projection-lab) - Unfold GeoJSON, shapefiles and GeoTIFFs onto butterfly and polyhedral map projections. By [@neincubed](https://x.com/neincubed) · [Open in Claude](https://claude.ai/artifact/TTKaV4cxeeeoU2nWfiphHC)
+- [GlyphShift](https://artifacts.place/apps/glyphshift-lookalike-text) - Turn English text into lookalike symbols from 18 scripts and symbol sets. Shared by [@punkofcatz](https://x.com/punkofcatz) · [Open in Claude](https://claude.ai/artifact/9cnzsHsbZTVc2rdMAk97uo)
+- [Vitals](https://artifacts.place/apps/vitals) - Watch your computer's performance from the menu bar. By [Felix Rieseberg](https://x.com/felixrieseberg) · [Open in Claude](https://claude.ai/artifact/NSkw2jaPZdkdqkrVfswSGc)
+- [こばこキット v3 (Kobako Kit v3)](https://artifacts.place/apps/kobako-kit-browser-tools) - Use 159 local browser tools for images, PDFs, data, text and audio. Shared by [@kureakurea01](https://x.com/kureakurea01) · [Open in Claude](https://claude.ai/artifact/WHvNKWon9Ye4vDU7sQizSA)
 
 ## Design
 
@@ -164,23 +168,13 @@ Full guide: [How to install a Claude artifact as a desktop app](https://artifact
 - [Kaomoji Maker](https://artifacts.place/apps/kaomoji-maker) - Build a custom kaomoji from expressive parts, then copy or share it. By [@rubywwwilde](https://x.com/rubywwwilde) · [Open in Claude](https://claude.ai/artifact/J17uZH5Jwa6mPYNPsA3sS3)
 - [Linnet](https://artifacts.place/apps/linnet) - A full image editor with layers. By [Felix Rieseberg](https://x.com/felixrieseberg) · [Open in Claude](https://claude.ai/artifact/HPtmhTpoSdHmRKNCJEUsoS)
 - [Project Event Horizon](https://artifacts.place/apps/project-event-horizon) - A landing page concept for a mission to the black hole at the Milky Way's center. By [@jinxz2115](https://x.com/jinxz2115) · [Open in Claude](https://claude.ai/artifact/7FHcCYnqRcYnMYTjE5T2oJ)
-- [モーション素材ライブラリ (Motion Asset Library)](https://artifacts.place/apps/motion-asset-library) - Tune 16 interface animations and export prompts plus HTML, CSS or React code. Shared by [@kureakurea01](https://x.com/kureakurea01) · [Open in Claude](https://claude.ai/artifact/DAW7Q6bh8XRQi8CBkcYn4h)
-- [切り絵漫才スタジオ (Paper-Cut Manzai Studio)](https://artifacts.place/apps/paper-cut-manzai-studio) - Edit paper-cut comedy characters while their manzai plays (in Japanese). Shared by [@nakazakifam](https://x.com/nakazakifam) · [Open in Claude](https://claude.ai/artifact/EYmYxfwZp5tqmDmgxjyXC8)
-
-## Utilities
-
-- [38 Special](https://artifacts.place/apps/38-special-clock) - Watch a live 8-hour ring alongside a conventional 12-hour clock. Shared by [@punkofcatz](https://x.com/punkofcatz) · [Open in Claude](https://claude.ai/artifact/EP1yDNMSYPCMgFbMwggsXZ)
-- [AGF 2026 관람 (AGF 2026 Visitor Guide)](https://artifacts.place/apps/agf-2026-booth-finder) - Search 118 AGF booths, find them on the map and make a checklist. Shared by [@Yae_Yi_](https://x.com/Yae_Yi_) · [Open in Claude](https://claude.ai/artifact/5haTrUJrWXdXThcfNwhob3)
-- [Facet Projection Lab](https://artifacts.place/apps/facet-projection-lab) - Unfold GeoJSON, shapefiles and GeoTIFFs onto butterfly and polyhedral map projections. By [@neincubed](https://x.com/neincubed) · [Open in Claude](https://claude.ai/artifact/TTKaV4cxeeeoU2nWfiphHC)
-- [GlyphShift](https://artifacts.place/apps/glyphshift-lookalike-text) - Turn English text into lookalike symbols from dozens of writing systems. Shared by [@punkofcatz](https://x.com/punkofcatz) · [Open in Claude](https://claude.ai/artifact/9cnzsHsbZTVc2rdMAk97uo)
-- [Vitals](https://artifacts.place/apps/vitals) - Watch your computer's performance from the menu bar. By [Felix Rieseberg](https://x.com/felixrieseberg) · [Open in Claude](https://claude.ai/artifact/NSkw2jaPZdkdqkrVfswSGc)
-- [こばこキット v3 (Kobako Kit v3)](https://artifacts.place/apps/kobako-kit-browser-tools) - Use 159 local browser tools for images, PDFs, data, text and audio. Shared by [@kureakurea01](https://x.com/kureakurea01) · [Open in Claude](https://claude.ai/artifact/WHvNKWon9Ye4vDU7sQizSA)
+- [モーション素材ライブラリ (Motion Asset Library)](https://artifacts.place/apps/motion-asset-library) - Browse and preview 16 interface animations with tags and playback controls. Shared by [@kureakurea01](https://x.com/kureakurea01) · [Open in Claude](https://claude.ai/artifact/DAW7Q6bh8XRQi8CBkcYn4h)
 
 ## Developer
 
 - [go_router Field Guide](https://artifacts.place/apps/go-router-field-guide) - Step through how Flutter's go_router turns a URL into a stack of pages. By [amrahmed242](https://github.com/amrahmed242) · [Open in Claude](https://claude.ai/artifact/EhdNAa6Y7YBsAhxxEXu8rx)
 - [Namespace Struct Map](https://artifacts.place/apps/namespace-struct-map) - Follow which Linux kernel structs a namespace lookup touches, step by step. By [paparazzi678 on HN](https://news.ycombinator.com/user?id=paparazzi678) · [Open in Claude](https://claude.ai/artifact/UNSTv6tj79oAsDeRnmiCNe)
-- [NEXORAD Gate demo](https://artifacts.place/apps/nexorad-gate-demo) - Try a 20-second keystroke-biometric kill-switch demo for AI agents. Shared by [minarer on HN](https://news.ycombinator.com/user?id=minarer) · [Open in Claude](https://claude.ai/artifact/B2dK9UtdBm5rQq72wHcqen)
+- [NEXORAD Gate demo](https://artifacts.place/apps/nexorad-gate-demo) - Try a 20-second typing-rhythm approval lock demo for AI agents. Shared by [minarer on HN](https://news.ycombinator.com/user?id=minarer) · [Open in Claude](https://claude.ai/artifact/B2dK9UtdBm5rQq72wHcqen)
 - [Riverpod 3 Field Guide](https://artifacts.place/apps/riverpod-3-field-guide) - See how Flutter Riverpod providers depend on each other, with a live graph. By [amrahmed242](https://github.com/amrahmed242) · [Open in Claude](https://claude.ai/artifact/PqNdX9ZtNpx8t2bJBBQjAZ)
 - [tangermeme workflow map](https://artifacts.place/apps/tangermeme-workflow-map) - Explore tangermeme functions by analysis stage, module connections and name. Shared by [jmschrei](https://github.com/jmschrei) · [Open in Claude](https://claude.ai/artifact/Mq1LZZJEUn8t3W35vFu7fv)
 - [Tern](https://artifacts.place/apps/tern) - A terminal with Claude alongside to explain and help. By [Felix Rieseberg](https://x.com/felixrieseberg) · [Open in Claude](https://claude.ai/artifact/7QjDeZEKPQUsDUCmFEjvyy)
