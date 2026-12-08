@@ -14,6 +14,8 @@ Since November 24, 2026, Claude for Mac and Windows can turn an artifact into a 
 
 Full guide: [How to install a Claude artifact as a desktop app](https://artifacts.place/install-as-app).
 
+Curated lists on artifacts.place: [The best Claude artifacts](https://artifacts.place/collections/best-claude-artifacts) · [Claude artifact examples](https://artifacts.place/collections/claude-artifact-examples) · [Vibe coded games made with Claude](https://artifacts.place/collections/vibe-coded-games) · [Physics and space simulations](https://artifacts.place/collections/physics-and-space-simulations)
+
 ## Contents
 
 - [Start here](#start-here)
@@ -225,7 +227,7 @@ Full guide: [How to install a Claude artifact as a desktop app](https://artifact
 
 ## Submit an app
 
-Made or found an artifact that works well as a desktop app? [Open a submission](https://github.com/edwluo/awesome-artifact-apps/issues/new?template=submit-app.yml). We open every link before listing it, write the one-line description ourselves, and add it to both this list and artifacts.place. Links that need a sign-in, collect passwords or payment details, or are mainly articles or reports are not listed.
+Made or found an artifact that works well as a desktop app? [Open a submission](https://github.com/edwluo/awesome-artifact-apps/issues/new?template=submit-app.yml) (what we accept: [artifacts.place/submit](https://artifacts.place/submit)). We open every link before listing it, write the one-line description ourselves, and add it to both this list and artifacts.place. Links that need a sign-in, collect passwords or payment details, or are mainly articles or reports are not listed.
 
 ## About
 
