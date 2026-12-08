@@ -1,14 +1,14 @@
 # Awesome Artifact Apps
 
-A hand-checked list of Claude artifacts you can install as Mac and Windows apps.
+A hand-checked list of Claude artifacts you can install as Mac, Windows and Linux apps.
 
-Since November 24, 2026, Claude for Mac and Windows can turn an artifact into a desktop app with **Install as app**. Every app below was opened in a real browser before it was listed. Browse them with screenshots at **[artifacts.place](https://artifacts.place)**.
+Since November 24, 2026, Claude for Mac and Windows (and since December, Linux) can turn an artifact into a desktop app with **Install as app**. Every app below was opened in a real browser before it was listed. Browse them with screenshots at **[artifacts.place](https://artifacts.place)**.
 
 **169 apps** · updated automatically from the [artifacts.place](https://artifacts.place) catalog · [Submit an app](#submit-an-app)
 
 ## How to install
 
-1. Update Claude for Mac or Windows (version 6.28899.0 or later) and sign in.
+1. Update Claude for Mac or Windows (version 6.28899.0 or later) or Linux (18.19841.1 or later) and sign in.
 2. Open any link below and choose **Install as app** from the artifact's title menu or **Share**.
 3. Allow only the permissions you trust the app with. Anthropic does not review apps before you install them.
 
